@@ -2,7 +2,7 @@
 
 2D stealth game made in Unity: you play as a raccoon that sneaks into the neighbourhood's houses at night to gather food for its kits before time runs out.
 
-Final project for GAME_OR_SIM JAM 26/27 · Universidad Pontificia Comillas (ICAI).
+Final project for Paradigmas y Técnicas de Programación · Universidad Pontificia Comillas (ICAI).
 
 ## Authors
 - Eduardo Tovar Ruiz
