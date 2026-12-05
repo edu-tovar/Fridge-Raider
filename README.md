@@ -1,2 +1,46 @@
-# Fridge-Raider
-2D stealth game in Unity: a raccoon sneaks into houses at night to steal food for its kits before dawn.
+# Fridge Raider
+
+2D stealth game made in Unity: you play as a raccoon that sneaks into the neighbourhood's houses at night to gather food for its kits before time runs out.
+
+Final project for GAME_OR_SIM JAM 26/27 · Universidad Pontificia Comillas (ICAI).
+
+## Authors
+- Eduardo Tovar Ruiz
+- Miguel Troyano Martín
+
+## Requirements
+- Unity **6000.6.8f1**
+- Git LFS (`git lfs install`)
+
+## Opening the project
+1. Clone the repository.
+2. Run `git lfs pull`.
+3. Open the folder with Unity Hub (version 6000.6.8f1).
+
+## How to play
+- Each night, choose a house and an entry point.
+- Find food without being seen by the owner and get out before dawn.
+- If you get caught in a house, you can't go back to it.
+- Gather enough food for your kits before the nights run out.
+
+## Project structure
+```
+Assets/
+  _Project/
+    Scripts/
+      Core/        # GameManager, game states, event bus
+      Player/      # Raccoon: movement, vision, carrying, status effects
+      AI/          # Owners: state machine, perception, pathfinding
+      Houses/      # Houses, entry points, hiding spots, food
+      Traps/       # Traps
+      Upgrades/    # Upgrades
+      UI/
+    ScriptableObjects/
+    Prefabs/
+    Scenes/
+    Art/
+    Audio/
+```
+
+## Credits
+Third-party assets keep their own licenses. See `CREDITS.md`.
