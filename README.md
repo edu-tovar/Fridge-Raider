@@ -28,14 +28,15 @@ Final project for Paradigmas y Técnicas de Programación · Universidad Pontifi
 Assets/
   _Project/
     Scripts/
-      Core/        # GameManager, game states, event bus
-      Player/      # Raccoon: movement, vision, carrying, status effects
+      UI/          # HUD, house map, shop, menus
+      Core/        # GameManager, game state machine and states
+      Night/       # Night setup and flow, entry points, hiding spots, food, traps
+      Campaign/    # Campaign state, house records, night results
+      Player/      # Raccoon: movement, vision, inventory, scent, stats and upgrades, status effects
       AI/          # Owners: state machine, perception, pathfinding
-      Houses/      # Houses, entry points, hiding spots, food
-      Traps/       # Traps
-      Upgrades/    # Upgrades
-      UI/
-    ScriptableObjects/
+      Shared/      # Event bus, events, shared interfaces
+      Data/        # ScriptableObject classes
+    ScriptableObjects/  # Design data assets: houses, owners, food, upgrades, config
     Prefabs/
     Scenes/
     Art/
