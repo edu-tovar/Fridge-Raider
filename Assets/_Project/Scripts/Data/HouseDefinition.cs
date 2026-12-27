@@ -7,9 +7,9 @@ namespace FridgeRaider.Data
     public sealed class HouseDefinition : ScriptableObject
     {
         [SerializeField] private string displayName;
-        [SerializeField, Tooltip("Entries, hiding spots, food spots, trap spots, the owner's route and the obstacles Tilemap.")]
+        [SerializeField, Tooltip("Entries, hiding spots, food spots, trap spots, the owner's route and the obstacles Tilemap. Walls and furniture have their colliders on different objects: only the walls are in the Walls layer.")]
         private GameObject layoutPrefab;
-        [SerializeField, Tooltip("Image of the layout for the house map, with the entries numbered in the same order as in the prefab.")]
+        [SerializeField, Tooltip("Image of the layout for the house map, with the entries numbered from 1 in the same order as in the prefab.")]
         private Sprite mapSprite;
         [SerializeField] private OwnerProfile owner;
         [SerializeField, Tooltip("Prefabs with a Trap component.")]

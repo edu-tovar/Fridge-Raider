@@ -18,7 +18,7 @@ namespace FridgeRaider.Data
         private float nightDuration;
 
         [Header("Raccoon")]
-        [SerializeField, Tooltip("Prefab with the RaccoonController, its Rigidbody2D and its Collider2D on its root.")]
+        [SerializeField, Tooltip("Prefab with the RaccoonController, its dynamic Rigidbody2D and its solid Collider2D on its root.")]
         private GameObject raccoonPrefab;
         [SerializeField, Min(0f)] private float baseSpeed;
         [SerializeField, Min(0), Tooltip("Pieces of food, not points.")]

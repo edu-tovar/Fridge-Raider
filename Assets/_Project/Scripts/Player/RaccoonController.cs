@@ -6,8 +6,9 @@ namespace FridgeRaider.Player
 {
     /// <summary>
     /// The raccoon. Traps and objects of the house act on it through these methods. It is on the root of
-    /// its prefab, next to its Rigidbody2D and its Collider2D. Any other collider goes on a child, so
-    /// that nobody takes it for the body.
+    /// its prefab, next to its Rigidbody2D, which is dynamic, and its Collider2D, which is not a trigger:
+    /// Unity does not report contacts between two solid kinematic bodies, and the owner would never
+    /// catch it. Any other collider goes on a child, so that nobody takes it for the body.
     /// </summary>
     public sealed class RaccoonController : MonoBehaviour, IPerceivable
     {
