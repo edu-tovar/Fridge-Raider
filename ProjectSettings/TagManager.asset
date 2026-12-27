@@ -41,6 +41,21 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Floor
+    uniqueID: 1183042651
+    locked: 0
+  - name: Objects
+    uniqueID: 2046173389
+    locked: 0
+  - name: Characters
+    uniqueID: 730918447
+    locked: 0
+  - name: Darkness
+    uniqueID: 1592260873
+    locked: 0
+  - name: AboveDarkness
+    uniqueID: 364507129
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

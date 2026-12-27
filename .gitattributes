@@ -1,3 +1,6 @@
+# Same line endings in the repository whatever the system of each one.
+* text=auto
+
 # Binary files stored in Git LFS. Unity YAML (.unity, .prefab, .asset, .meta) stays in normal Git.
 
 # Images
