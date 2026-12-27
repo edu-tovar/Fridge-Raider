@@ -1,0 +1,26 @@
+{
+    "name": "FridgeRaider.Sandbox.LineB",
+    "rootNamespace": "FridgeRaider.Sandbox.LineB",
+    "references": [
+        "FridgeRaider.Shared",
+        "FridgeRaider.Data",
+        "FridgeRaider.Campaign",
+        "FridgeRaider.Player",
+        "FridgeRaider.AI",
+        "FridgeRaider.Night",
+        "FridgeRaider.Core",
+        "FridgeRaider.UI",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

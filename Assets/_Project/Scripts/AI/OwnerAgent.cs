@@ -17,6 +17,7 @@ namespace FridgeRaider.AI
         /// NightBuilder calls it while the owner is inactive, before Awake: it only keeps references.
         /// </summary>
         /// <param name="target">Only for the vision sensor: the brain never receives it.</param>
+        /// <param name="route">At least one point. NightBuilder places the owner on the first one.</param>
         public void Configure(
             IOwnerBrain brain,
             OwnerProfile profile,

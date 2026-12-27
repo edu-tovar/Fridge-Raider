@@ -1,0 +1,23 @@
+{
+    "name": "FridgeRaider.Sandbox.LineA",
+    "rootNamespace": "FridgeRaider.Sandbox.LineA",
+    "references": [
+        "FridgeRaider.Shared",
+        "FridgeRaider.Data",
+        "FridgeRaider.Campaign",
+        "FridgeRaider.Player",
+        "FridgeRaider.AI",
+        "FridgeRaider.Night",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.2D.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
