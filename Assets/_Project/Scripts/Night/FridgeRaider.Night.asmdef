@@ -1,0 +1,20 @@
+{
+    "name": "FridgeRaider.Night",
+    "rootNamespace": "FridgeRaider.Night",
+    "references": [
+        "FridgeRaider.Shared",
+        "FridgeRaider.Data",
+        "FridgeRaider.Campaign",
+        "FridgeRaider.Player",
+        "FridgeRaider.AI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

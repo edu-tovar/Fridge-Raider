@@ -1,0 +1,17 @@
+{
+    "name": "FridgeRaider.Campaign",
+    "rootNamespace": "FridgeRaider.Campaign",
+    "references": [
+        "FridgeRaider.Shared",
+        "FridgeRaider.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,21 @@
+{
+    "name": "FridgeRaider.UI",
+    "rootNamespace": "FridgeRaider.UI",
+    "references": [
+        "FridgeRaider.Shared",
+        "FridgeRaider.Data",
+        "FridgeRaider.Campaign",
+        "FridgeRaider.Core",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
