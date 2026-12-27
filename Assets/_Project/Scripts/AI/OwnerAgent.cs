@@ -6,7 +6,11 @@ using UnityEngine;
 
 namespace FridgeRaider.AI
 {
-    /// <summary>The owner of the house: it perceives, remembers, lets its brain decide, and moves.</summary>
+    /// <summary>
+    /// The owner of the house: it perceives, remembers, lets its brain decide, and moves. It is on the
+    /// root of its prefab. It publishes PlayerCaught when it touches the raccoon, unless it is hidden,
+    /// or finds it in a hiding spot.
+    /// </summary>
     public sealed class OwnerAgent : MonoBehaviour
     {
         /// <summary>

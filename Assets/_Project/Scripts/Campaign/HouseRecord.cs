@@ -28,7 +28,10 @@ namespace FridgeRaider.Campaign
             throw new NotImplementedException();
         }
 
-        /// <summary>Uses up the entry and, if the raccoon did not escape, closes the house.</summary>
+        /// <summary>
+        /// Uses up the entry and, if the raccoon did not escape, closes the house. CampaignState calls it
+        /// when it applies the result of the night; NightController does not.
+        /// </summary>
         public void EndVisit(int entry, bool escaped)
         {
             throw new NotImplementedException();

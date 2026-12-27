@@ -7,7 +7,9 @@ namespace FridgeRaider.AI
     {
         Vector2 Position { get; }
 
-        /// <summary>Returns whether the raccoon was inside.</summary>
+        /// <summary>
+        /// Returns whether the raccoon was inside. It only answers: OwnerAgent publishes PlayerCaught.
+        /// </summary>
         bool Search();
     }
 }

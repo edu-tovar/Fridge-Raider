@@ -4,7 +4,10 @@ using UnityEngine;
 
 namespace FridgeRaider.Player
 {
-    /// <summary>The raccoon. Traps and objects of the house act on it through these methods.</summary>
+    /// <summary>
+    /// The raccoon. Traps and objects of the house act on it through these methods. It is on the root of
+    /// its prefab, next to its Rigidbody2D and its Collider2D.
+    /// </summary>
     public sealed class RaccoonController : MonoBehaviour, IPerceivable
     {
         public Inventory Inventory => throw new NotImplementedException();

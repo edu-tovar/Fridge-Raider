@@ -5,7 +5,8 @@ namespace FridgeRaider.Data
     [CreateAssetMenu(menuName = "Fridge Raider/Owner", fileName = "Owner")]
     public sealed class OwnerProfile : ScriptableObject
     {
-        [SerializeField] private GameObject prefab;
+        [SerializeField, Tooltip("Prefab with the OwnerAgent on its root.")]
+        private GameObject prefab;
         [SerializeField, Min(0f)] private float baseSpeed;
         [SerializeField, Min(0f)] private float visionRange;
         [SerializeField, Range(0f, 360f), Tooltip("Full width of the vision cone, in degrees.")]
