@@ -1,4 +1,3 @@
-using System;
 using System.Linq;
 using FridgeRaider.Data;
 
@@ -25,7 +24,7 @@ namespace FridgeRaider.Campaign
         /// <summary>Whether the house is open and has an entry left.</summary>
         public bool CanEnter()
         {
-            throw new NotImplementedException();
+            return !IsClosed && Visits < UsedEntries.Length;
         }
 
         /// <summary>
@@ -34,7 +33,12 @@ namespace FridgeRaider.Campaign
         /// </summary>
         public void EndVisit(int entry, bool escaped)
         {
-            throw new NotImplementedException();
+            UsedEntries[entry] = true;
+
+            if (!escaped)
+            {
+                IsClosed = true;
+            }
         }
     }
 }
