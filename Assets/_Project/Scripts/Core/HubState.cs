@@ -32,5 +32,11 @@ namespace FridgeRaider.Core
         {
             game.Campaign.TryBuy(upgrade);
         }
+
+        /// <summary>Goes to choose a house for tonight.</summary>
+        public void GoOut()
+        {
+            game.ChangeState(new HouseSelectState(game));
+        }
     }
 }
