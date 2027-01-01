@@ -41,6 +41,7 @@ Assets/
     Scenes/
     Art/
     Audio/
+    Sandbox/       # Test scenes and assets: one folder per line of work, not in the build
 ```
 
 ## Credits
