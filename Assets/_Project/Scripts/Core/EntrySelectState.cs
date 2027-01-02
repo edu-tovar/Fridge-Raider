@@ -27,6 +27,21 @@ namespace FridgeRaider.Core
         {
         }
 
+        /// <summary>
+        /// Starts the night at that entry. Used ones are ignored. The entry is used up when the night
+        /// ends, not here.
+        /// </summary>
+        /// <param name="entry">Index of the entry in HouseRecord.UsedEntries.</param>
+        public void Select(int entry)
+        {
+            if (House.UsedEntries[entry])
+            {
+                return;
+            }
+
+            game.ChangeState(new NightState(game, House, entry));
+        }
+
         /// <summary>Returns to the choice of house, to compare it with the others.</summary>
         public void Back()
         {
